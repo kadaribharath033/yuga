@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUGA | Curated Affiliate Showcase</title>
+    <meta name="description" content="Discover curated high-end products across tech, home, lifestyle, and jewelry.">
+    <!-- Open Graph / Pinterest SEO -->
+    <meta property="og:title" content="YUGA | Clean Luxury Essentials">
+    <meta property="og:description" content="A minimalist curation of top-tier products.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">YUGA</a>
+            <nav class="nav">
+                <a href="#curation">Curation</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Intro -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Elevated Living.</h1>
+                <p>A curated selection of minimalist, high-quality essentials designed for a modern aesthetic.</p>
+            </div>
+        </section>
+
+        <!-- Category Filters -->
+        <section class="filters-section" id="curation">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="tech">Tech</button>
+                <button class="filter-btn" data-filter="home">Home</button>
+                <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+                <button class="filter-btn" data-filter="jewelry">Jewelry</button>
+            </div>
+        </section>
+
+        <!-- Bento Grid / Masonry Layout -->
+        <section class="product-grid-section">
+            <div class="bento-grid" id="product-grid">
+                <!-- Products will be injected by JS or hardcoded here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="footer" id="about">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>YUGA</h2>
+                <p>Curating the exceptional.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Twitter</a>
+            </div>
+            <div class="footer-legal">
+                <p class="disclosure"><strong>Affiliate Disclosure:</strong> YUGA is a curated showcase. We may earn a commission on purchases made through our links, at no extra cost to you.</p>
+                <p>&copy; 2026 YUGA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
